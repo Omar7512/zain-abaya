@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="JENIN">
+  <rect width="900" height="1200" fill="#E6D9C6"/>
+  <ellipse cx="450" cy="180" rx="300" ry="140" fill="#C4A574" opacity="0.10"/>
+  <ellipse cx="450" cy="1080" rx="340" ry="90" fill="#C4A574" opacity="0.08"/>
+  <path d="M430 92h40v28h-40z" fill="#C4A574" opacity="0.7"/>
+  <circle cx="450" cy="86" r="14" fill="none" stroke="#C4A574" stroke-width="3"/>
+  <path d="M330 150h240" stroke="#C4A574" stroke-width="3" stroke-linecap="round"/>
+  <path d="M338 168
+           C250 250 230 430 248 980
+           Q450 1068 652 980
+           C670 430 650 250 562 168
+           C520 198 380 198 338 168Z" fill="#1C1612"/>
+  <path d="M404 176 Q450 248 496 176" fill="#E6D9C6"/>
+  <path d="M250 430 C210 520 200 640 214 760 L268 900" fill="#1C1612" opacity="0.95"/>
+  <path d="M650 430 C690 520 700 640 686 760 L632 900" fill="#1C1612" opacity="0.95"/>
+  <path d="M338 168 C360 210 540 210 562 168" fill="none" stroke="#F7F1E8" stroke-width="10" opacity="0.35"/>
+  <g opacity="0.55" fill="none" stroke="#C4A574" stroke-width="1.6">
+           <path d="M340 420 q110 -40 220 0" />
+           <path d="M320 520 q130 -50 260 0" />
+           <path d="M310 640 q140 -46 280 0" />
+           <circle cx="450" cy="500" r="6" fill="#C4A574" stroke="none" />
+           <circle cx="390" cy="560" r="4" fill="#C4A574" stroke="none" />
+           <circle cx="510" cy="560" r="4" fill="#C4A574" stroke="none" />
+         </g>
+  <text x="450" y="1148" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#C4A574" letter-spacing="4">JENIN</text>
+</svg>
